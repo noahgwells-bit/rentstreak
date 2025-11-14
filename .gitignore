@@ -1,0 +1,10 @@
+.DS_Store
+/build
+.gradle
+.idea
+Pods
+DerivedData
+*/build
+xcuserdata
+*.xcuserstate
+*.iml
